@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. - [Flynt](https://flynt-theme.github.io/flynt) for [Helix](https://helix-editor.com).
 
+![Flynt light and dark](assets/screenshot.png)
+
 ## Install
 
 1. Copy the theme files into `~/.config/helix/themes/` (create it if it doesn't exist):
